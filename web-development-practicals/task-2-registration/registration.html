@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Student Registration</title><link rel="stylesheet" href="style.css"></head><body>
+<main class="wrap"><header><span>RISE • STUDENT PORTAL</span><h1>Student Registration</h1><p>Enter your details to create a student registration record.</p></header>
+<form id="registrationForm"><div class="grid">
+<label>Full name<input name="name" type="text" placeholder="Enter your full name" required></label>
+<label>Email address<input name="email" type="email" placeholder="you@example.com" required></label>
+<label>Phone number<input name="phone" type="tel" pattern="[0-9+() -]{8,16}" placeholder="Enter phone number" required></label>
+<label>Date of birth<input name="dob" type="date" required></label>
+</div><fieldset><legend>Gender</legend><label class="inline"><input type="radio" name="gender" value="Female" required> Female</label><label class="inline"><input type="radio" name="gender" value="Male"> Male</label><label class="inline"><input type="radio" name="gender" value="Other"> Other</label><label class="inline"><input type="radio" name="gender" value="Prefer not to say"> Prefer not to say</label></fieldset>
+<label>Course<select name="course" required><option value="">Choose a course</option><option>B.Tech CSE AI &amp; ML</option><option>B.Tech CSE</option><option>BBA</option><option>BCA</option><option>Other</option></select></label>
+<button type="submit">Submit registration</button><p id="message" role="status" aria-live="polite"></p></form>
+<section class="records"><h2>Sample student records</h2><div class="table-scroll"><table><thead><tr><th>Student name</th><th>Roll number</th><th>Course</th></tr></thead><tbody><tr><td>Aarav Sharma</td><td>RISE-001</td><td>B.Tech CSE</td></tr><tr><td>Priya Verma</td><td>RISE-002</td><td>BCA</td></tr><tr><td>Rahul Singh</td><td>RISE-003</td><td>B.Tech AI &amp; ML</td></tr></tbody></table></div><small>Illustrative sample entries for the practical record.</small></section></main>
+<script src="script.js"></script></body></html>
